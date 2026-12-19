@@ -1,9 +1,9 @@
 // Replace each value with your Firebase project's web-app configuration.
 export const firebaseConfig = {
-  apiKey: "REPLACE_ME",
-  authDomain: "REPLACE_ME.firebaseapp.com",
-  projectId: "REPLACE_ME",
-  appId: "REPLACE_ME"
+  apiKey: "AIzaSyDazFTax2tf2HYMkNlPH_IRsknjbTXGGIs",
+  authDomain: "echocall-5b542.firebaseapp.com",
+  projectId: "echocall-5b542",
+  appId: "1:101022940196:web:8a5509914666296c17acb1"
 };
 
 // For production reliability, add your TURN server here, with short-lived credentials.
