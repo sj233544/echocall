@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <title>EchoCall | Private voice calls</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="top"><a class="brand" href="./">◉ EchoCall</a><span class="pill">Browser-to-browser audio</span></header>
+    <section class="hero">
+      <p class="eyebrow">SIMPLE. PRIVATE. INSTANT.</p>
+      <h1>Make a voice call<br><span>from anywhere.</span></h1>
+      <p class="subtitle">Create a room, share the link, and talk. No account or app download needed.</p>
+    </section>
+    <section class="card" aria-labelledby="cardTitle">
+      <div class="cardhead"><div><h2 id="cardTitle">Your call room</h2><p id="roomHint">Start a room or open an invitation link.</p></div><span id="status" class="status" role="status" aria-live="polite">Starting…</span></div>
+      <div class="avatars" aria-hidden="true"><div class="avatar">YOU</div><div class="wave">)))</div><div class="avatar guest">GUEST</div></div>
+      <p id="timer" class="timer" aria-live="off">00:00</p>
+      <p id="message" class="message" role="alert"></p>
+      <div class="actions">
+        <button id="createBtn" class="primary" type="button" disabled>Create a call room</button>
+        <button id="joinBtn" class="primary hidden" type="button" disabled>Join voice call</button>
+        <button id="copyBtn" class="secondary hidden" type="button">Copy invite link</button>
+        <button id="muteBtn" class="secondary hidden" type="button" aria-pressed="false">Mute microphone</button>
+        <button id="leaveBtn" class="danger hidden" type="button">Leave call</button>
+      </div>
+      <div id="invitePanel" class="invite hidden"><label for="inviteUrl">Your private invitation link</label><input id="inviteUrl" readonly aria-label="Invitation link"><small>Only share with the person you want to call.</small></div>
+    </section>
+    <footer>Microphone access is requested only when you start or join a call. Audio travels through WebRTC, not Firestore.</footer>
+  </main>
+  <audio id="remoteAudio" autoplay playsinline></audio>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
